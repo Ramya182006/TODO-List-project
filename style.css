@@ -1,0 +1,301 @@
+/* 🌟 GLOBAL */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fb;
+}
+
+/* 🌟 HOME PAGE */
+.home {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #667eea, #764ba2);
+}
+
+.homeBox {
+  background: white;
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.homeBox h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.homeBox button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: #667eea;
+  color: white;
+  font-size: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.homeBox button:hover {
+  background: #4a5bdc;
+}
+
+/* 🌟 PLANNER LAYOUT */
+body {
+  display: flex;
+}
+
+/* 🌟 SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: #111827;
+  color: white;
+  height: 100vh;
+  padding: 25px;
+  box-shadow: 4px 0px 12px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.sidebar ul {
+  padding: 0;
+}
+
+.sidebar li {
+  list-style: none;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar li:hover {
+  background: #374151;
+}
+
+.homeBtn {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.homeBtn:hover {
+  background: #4a5bdc;
+}
+
+/* 🌟 MAIN CONTENT */
+.main {
+  flex: 1;
+  padding: 40px;
+}
+
+.main h1 {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+#categoryTitle {
+  color: gray;
+  margin-bottom: 25px;
+}
+
+/* 🌟 TASK INPUT BOX */
+.taskBox {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 15px;
+}
+
+.taskBox input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  outline: none;
+  flex: 1;
+}
+
+.taskBox input:focus {
+  border-color: #667eea;
+}
+
+.taskBox button {
+  padding: 12px 20px;
+  border: none;
+  background: #22c55e;
+  color: white;
+  font-size: 15px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.taskBox button:hover {
+  background: #16a34a;
+}
+
+/* 🌟 TASK LIST */
+ul {
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  background: white;
+  margin: 12px 0;
+  padding: 18px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.2s;
+}
+
+li:hover {
+  transform: scale(1.02);
+}
+
+li button {
+  margin-right: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+li button:first-child {
+  background: #3b82f6;
+  color: white;
+}
+
+li button:first-child:hover {
+  background: #2563eb;
+}
+
+li button:last-child {
+  background: #ef4444;
+  color: white;
+}
+
+li button:last-child:hover {
+  background: #dc2626;
+}
+
+/* 🌟 POPUP NOTIFICATION */
+#popup {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #111827;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 15px;
+  font-size: 15px;
+  display: none;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 🌟 PROGRESS BAR */
+.progressBox {
+  margin-bottom: 20px;
+}
+
+.progressBar {
+  width: 100%;
+  height: 18px;
+  background: #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  width: 0%;
+  background: #22c55e;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+/* 🌟 RESPONSIVE */
+@media (max-width: 500px) {
+  .taskBox { flex-direction: column; }
+  input, button { width: 100%; }
+  .sidebar { width: 100%; text-align: center; height: auto; }
+}
+
+/* 🌙 DARK MODE */
+.dark { background: #111; color: white; }
+.dark li { background: #222; color: white; }
+.dark .taskBox { background: #1f2937; }
+/* 🌟 QUOTE BOX */
+.quoteBox {
+  margin: 20px 0;
+  padding: 15px 20px;
+  background: #fef3c7;
+  border-left: 5px solid #f59e0b;
+  font-style: italic;
+  border-radius: 10px;
+  display: none; /* hidden until button clicked */
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.dark .quoteBox {
+  background: #78350f;
+  color: #fef3c7;
+  border-left: 5px solid #facc15;
+}
+/* 🌟 HOME PAGE QUOTE BOX */
+.quoteBoxHome {
+  margin-top: 20px;
+  padding: 15px 20px;
+  background: #fef3c7;
+  border-left: 5px solid #f59e0b;
+  font-style: italic;
+  border-radius: 10px;
+  display: none;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* 🌟 PLANNER QUOTE BOX */
+.quoteBox {
+  margin: 20px 0;
+  padding: 15px 20px;
+  background: #fef3c7;
+  border-left: 5px solid #f59e0b;
+  font-style: italic;
+  border-radius: 10px;
+  display: none;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.dark .quoteBoxHome, .dark .quoteBox {
+  background: #78350f;
+  color: #fef3c7;
+  border-left: 5px solid #facc15;
+}
+
+/* 🌟 STREAK & POINTS BOX */
+#streakBox, #pointsBox {
+  margin: 10px 0;
+  font-weight: bold;
+}
+

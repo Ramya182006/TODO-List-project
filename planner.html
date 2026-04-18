@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Planner | Enhanced Todo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>📂 Categories</h2>
+    <ul>
+      <li onclick="selectCategory('Day 1')">Day 1</li>
+      <li onclick="selectCategory('Day 2')">Day 2</li>
+      <li onclick="selectCategory('Week Plan')">Week Plan</li>
+    </ul>
+
+    <button class="homeBtn" onclick="location.href='home.html'">🏠 Home</button>
+    <button class="homeBtn" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <h1>📝 Enhanced Todo Planner</h1>
+    <h3 id="categoryTitle">Selected: Day 1</h3>
+
+    <!-- Gamification -->
+    <div id="streakBox">🔥 Current Streak: 0</div>
+    <div id="pointsBox">⭐ Points: 0</div>
+
+    <!-- Quote Box -->
+    <div id="quoteBox" class="quoteBox"></div>
+
+    <!-- Progress Bar -->
+    <div class="progressBox">
+      <p id="progressText">Progress: 0/0 Completed</p>
+      <div class="progressBar">
+        <div class="progressFill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <!-- Task Input -->
+    <div class="taskBox">
+      <input type="text" id="taskInput" placeholder="Enter your task">
+      <input type="datetime-local" id="deadlineTime">
+      <select id="prioritySelect">
+        <option value="High">🔥 High</option>
+        <option value="Medium">⚡ Medium</option>
+        <option value="Low">🌿 Low</option>
+      </select>
+      <select id="moodSelect">
+        <option value="happy">😊 Happy</option>
+        <option value="neutral">😐 Neutral</option>
+        <option value="stressed">😓 Stressed</option>
+      </select>
+      <label>
+        <input type="checkbox" id="alarmCheck"> Enable Alarm 🔔
+      </label>
+      <button id="addBtn">Add Task</button>
+    </div>
+
+    <!-- Search Tasks -->
+    <input type="text" id="searchInput" placeholder="🔍 Search tasks...">
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+
+    <!-- Popup Notification -->
+    <div id="popup"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home | Enhanced Todo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+  <div class="homeBox">
+    <h1>👋 Welcome Ramya!</h1>
+    <p>Your Gamified Todo + Mood Tracker App</p>
+
+    <!-- Motivational Quote Section -->
+    <div id="quoteBoxHome" class="quoteBoxHome"></div>
+    <button onclick="showQuoteHome()" style="margin-top:15px;">💡 Show Motivational Quote</button>
+
+    <br><br>
+    <!-- Button to go to Planner -->
+    <a href="planner.html">
+      <button>Go to Planner ➜</button>
+    </a>
+  </div>
+
+  <script>
+    let quoteBoxHome = document.getElementById("quoteBoxHome");
+
+    // Motivational quotes array
+    let quotes = [
+      "Believe in yourself! Every day is a new opportunity.",
+      "Success is not final, failure is not fatal: Keep going!",
+      "Dream big, work hard, stay focused.",
+      "The harder you work for something, the greater you'll feel when you achieve it.",
+      "Don't watch the clock; do what it does. Keep going.",
+      "Push yourself, because no one else is going to do it for you.",
+      "Small steps every day lead to big results.",
+      "Mistakes are proof that you are trying. Keep learning!"
+    ];
+
+    function showQuoteHome() {
+      let randomIndex = Math.floor(Math.random() * quotes.length);
+      quoteBoxHome.textContent = quotes[randomIndex];
+      quoteBoxHome.style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
